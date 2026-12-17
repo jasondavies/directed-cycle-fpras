@@ -50,7 +50,7 @@ theorem rejectionCount_ideal (O : Oracle Q) (proposal : Prog Q (Option Ω))
         (2*W)*(Law.sampleAverage f n xs-Z/(2*W)) := by field_simp
     rw [hz, abs_mul, abs_of_pos (show 0 < 2*W by positivity)]
     rw [← div_le_iff₀' (show 0 < 2*W by positivity)]
-    ring
+    ring_nf
   unfold rejectionCount
   rw [Prog.exp_bind, Prog.exp_replicate]
   change (∑ xs, _ * (if eps*Z ≤ |2*W*Law.sampleAverage f n xs-Z| then (1 : ℝ) else 0)) ≤ _

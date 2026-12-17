@@ -80,7 +80,7 @@ finite-bit implementation.
 
 ## Reproduce
 
-Requires Lean **4.35.0** via [elan](https://github.com/leanprover/elan), pinned
+Requires Lean **4.37.0** via [elan](https://github.com/leanprover/elan), pinned
 mathlib, and Python 3. The regression checks need no third-party Python packages.
 
 ```sh
